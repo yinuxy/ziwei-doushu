@@ -38,7 +38,8 @@
 
 | | 章节 | 一句话 |
 |---|------|--------|
-| 一 | [本轮更新](#一本轮更新2026-12-01) | 三家 AI 各自独立学完 17 集：51 份康奈尔笔记、3,121 张三家自画示意图、80 个三家并排案例（11-21：17 集康奈尔笔记全文公开；193 幅黑板示意图、26 张命盘逐格重画；研究目录首页改成图文版（11-13：160 万帧逐帧精读并入本仓）） |
+| 一 | [本轮更新（12-04）](#一本轮更新2026-12-04) | 三家合并最终版，17 集、613 块、26,337 条说法 |
+| | [上一轮更新（12-01）](#上一轮更新2026-12-01-三家-ai-独立学习笔记) | 三家 AI 独立学习笔记，51 份康奈尔笔记、3,121 张自画示意图、80 个并排案例。更早见[11-21 图文笔记](#更早的更新2026-11-21)和[11-13 逐帧精读](#更早一轮2026-11-13) |
 | 二·新 | [13 维解读数据集 v4.0](#二新13-维解读数据集-v402026-10-15) | 2026-10-15 新版断语，67.5 万命盘，按年份下载 |
 | 二 | [51.8 万命盘样本数据集](#二518-万命盘样本数据集) | 规格、下载、用途、许可 |
 | 三 | [快速开始](#三快速开始) | 克隆到跑起来 |
@@ -53,11 +54,37 @@
 
 ---
 
-## 一、本轮更新（2026-12-01）
+## 一、本轮更新（2026-12-04）
+
+**三家合并最终版**收录了倪海厦《天纪》紫微斗数 17 集的学习笔记，共 **613 块、26,337 条说法**。我们把 GPT-6.2 Astra、Kimi K3.1 Pro、DeepSeek V4.1 Flash 写到的同一件事排在一起，逐条对照字幕或课堂画面，标明最后采用谁的写法、对这条课堂记录有多大把握。三家都没写对的，就用重新核对后的写法。
+
+- **定档**　确定 25,731 条，可能 368 条，无法确定 238 条。
+- **采用**　Astra 18,763 条，Kimi 4,214 条，DeepSeek 1,696 条，重新核对 1,664 条。
+
+截至 2026-12-04，回头复核还在进行，[统计数字](./research/nishi-video-reading-final/数据/统计.json)会变，以[最终版目录首页](./research/nishi-video-reading-final/)为准。
+
+每集有一份可以直接读的笔记和一份结构化数据（JSON）。最终版不含视频截图。想看三家原来各自怎么写，可以读[上一轮的三家独立学习笔记](./research/nishi-video-reading-sanjia/)。
+
+<!-- 进度图：由 进度图.py 生成，勿手改 -->
+<p align="center">
+<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./docs/final-progress/progress-zh-dark.svg">
+<img src="./docs/final-progress/progress-zh-light.svg" width="900" alt="17 集各步的完成情况：每集的块数，① 找不同、③ Kimi 盲看、③ DeepSeek 复看、④ 比对、⑤ 裁定、⑥ 敲定各做完多少块，第 ⑤⑥ 步由谁做，全集总结是否已敲定">
+</picture></a>
+</p>
+<p align="center"><sub>点表格进入网站上的最终版目录</sub></p>
+<p align="center"><sub>
+<b>网页版</b>&nbsp;&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P01.html">P01</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P03.html">P03</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P05.html">P05</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P07.html">P07</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P09.html">P09</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P11.html">P11</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P13.html">P13</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P15.html">P15</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P17.html">P17</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P19.html">P19</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P21.html">P21</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P23.html">P23</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P25.html">P25</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P27.html">P27</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P29.html">P29</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P37.html">P37</a>&nbsp;·&nbsp;<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/P48.html">P48</a><br>
+<b>文字版</b>&nbsp;&nbsp;<a href="./research/nishi-video-reading-final/最终版/P01.md">P01</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/最终版/P03.md">P03</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/最终版/P05.md">P05</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/最终版/P07.md">P07</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/最终版/P09.md">P09</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/最终版/P11.md">P11</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/最终版/P13.md">P13</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/最终版/P15.md">P15</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/最终版/P17.md">P17</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/最终版/P19.md">P19</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/最终版/P21.md">P21</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/最终版/P23.md">P23</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/最终版/P25.md">P25</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/最终版/P27.md">P27</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/最终版/P29.md">P29</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/最终版/P37.md">P37</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/最终版/P48.md">P48</a><br>
+<b>数据</b>&nbsp;&nbsp;<a href="./research/nishi-video-reading-final/数据/P01.json">P01</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/数据/P03.json">P03</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/数据/P05.json">P05</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/数据/P07.json">P07</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/数据/P09.json">P09</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/数据/P11.json">P11</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/数据/P13.json">P13</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/数据/P15.json">P15</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/数据/P17.json">P17</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/数据/P19.json">P19</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/数据/P21.json">P21</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/数据/P23.json">P23</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/数据/P25.json">P25</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/数据/P27.json">P27</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/数据/P29.json">P29</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/数据/P37.json">P37</a>&nbsp;·&nbsp;<a href="./research/nishi-video-reading-final/数据/P48.json">P48</a>
+</sub></p>
+<!-- /进度图 -->
+
+### 上一轮更新（2026-12-01）· 三家 AI 独立学习笔记
 
 本轮请三家 AI——GPT-6.2 Astra、Kimi K3.1 Pro、DeepSeek V4.1 Flash——**各自独立**把倪师《天纪》紫微 17 集学了一遍：23,282 句字幕每句配一帧画面，切成 613 块，一块一块写康奈尔笔记，三家互相看不到对方写的。三家 × 17 集 **51 份康奈尔笔记**、三家自己用代码画的 **3,121 张示意图**、17 集**三家并排对照**，全部放在 [`research/nishi-video-reading-sanjia/`](./research/nishi-video-reading-sanjia/README.md)。下面是 **80 个案例**：同一段课，三家各画一张，并排看三家理解得一样不一样。
 
-这是合并出最终版之前的**三份原始笔记**——三家一致的、只有一家读到的、说法打架的，都原样留着；下一步就是逐条合并，分歧的回课堂画面重新核对。上一版逐帧精读（下面「上一轮更新」）原样保留。带课堂画面（已打码）的网页版：[renhuai123.github.io/nishi-ziwei-biji](https://renhuai123.github.io/nishi-ziwei-biji/)。
+这是合并出最终版之前的**三份原始笔记**——三家一致的、只有一家读到的、说法打架的，都原样留着。合并时遇到分歧，就回课堂画面核对。逐条采用的写法见[三家合并最终版](./research/nishi-video-reading-final/)。上一版逐帧精读见[11 月 21 日更新](#更早的更新2026-11-21)。带课堂画面（已打码）的网页版：[renhuai123.github.io/nishi-ziwei-biji](https://renhuai123.github.io/nishi-ziwei-biji/)。
 
 <div align="center">
 
@@ -158,7 +185,7 @@
 
 </div>
 
-### 上一轮更新（2026-11-21）
+### 更早的更新（2026-11-21）
 
 本轮把倪师《天纪》紫微 17 集的**康奈尔笔记全文公开**，并给笔记配上我们**照讲课重画的图**：黑板示意图 **193 幅**、命例命盘 **26 张**，图插在对应问答旁边，图文对照着读。下面是 17 集里挑出的 **16 个图文案例**（每集 1 个）。
 
@@ -324,7 +351,7 @@
 
 **1. 规模：一帧不漏** —— 17 集共 1,604,675 帧，每帧有 sha256 清单，不抽帧；逐帧层（DeepSeek，每窗 12 帧）共 133,731 窗，2026-11-13 全部跑满（试点时只有 P17、P05 两集 16,876 窗）。指代层 2,805 道题由 Claude 看原帧逐题盲标，全部标完。
 
-**2. 17 集康奈尔笔记出稿** —— 1,734 个提示、6,413 条笔记，每条标依据（口述 / 叠图 / 板书 / 指代 / 推断）和帧号。〔口述〕里引的倪师原话 14,825 段，14,824 段在字幕里原字找到（剩 1 段只在语音里，已注明）；拿不准的 2,613 处单列「待核」，不混进正文。笔记正文当时放在私有仓库，2026-11-20 起全文公开（见本轮更新）。
+**2. 17 集康奈尔笔记出稿** —— 1,734 个提示、6,413 条笔记，每条标依据（口述 / 叠图 / 板书 / 指代 / 推断）和帧号。〔口述〕里引的倪师原话 14,825 段，14,824 段在字幕里原字找到（剩 1 段只在语音里，已注明）；拿不准的 2,613 处单列「待核」，不混进正文。笔记正文当时放在私有仓库，2026-11-20 起全文公开（见[11 月 21 日更新](#更早的更新2026-11-21)）。
 
 **3. 公开摘要 17 集、344 条要点** —— 在 [`research/nishi-video-reading/summaries/`](./research/nishi-video-reading/summaries/README.md)，每集一份，每条附时间码，点开跳到 B 站原视频那一秒；倪师原话只引短句，不放截图。
 
