@@ -126,7 +126,7 @@ Zi Wei Dou Shu is our first project at [Ouranic](https://ouranic.ai/?from=gh-rea
 
 ## 2. Methods and implementation
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/overview-en-dark.svg"><img src="./docs/guide/overview-en.svg" alt="17 lectures lead to 26,337 entries. Birth data determine a chart. A calendar index locates readings for 518,400 charts." width="100%"></picture></p>
+<p><img src="./docs/guide/overview-en.svg#gh-light-mode-only" alt="17 lectures lead to 26,337 entries. Birth data determine a chart. A calendar index locates readings for 518,400 charts." width="100%"><img src="./docs/guide/overview-en-dark.svg#gh-dark-mode-only" alt="17 lectures lead to 26,337 entries. Birth data determine a chart. A calendar index locates readings for 518,400 charts." width="100%"></p>
 
 <p align="center"><a href="#reading-example">Read a passage</a> · <a href="#chart-example">Trace a chart</a> · <a href="#index-example">Look up a file</a> · <a href="#results">Results</a></p>
 
@@ -173,11 +173,11 @@ Take a [regression test](./scripts/regression/form-true-solar-day.test.ts) for 2
 
 Those 20 degrees of longitude account for 80 minutes. The equation of time adds a correction of about −13 minutes on that date. The two [solar times](./lib/ziwei/true-solar-time.ts) now fall on opposite sides of 23:00. Under the default late Zi rule one chart uses 1 February and the other uses 31 January.
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/solar-en-dark.svg"><img src="./docs/guide/solar-en.svg" alt="100° E gives 21:56:56, Hai on 31 January. 120° E gives 23:16:56, Zi on 1 February." width="100%"></picture></p>
+<p><img src="./docs/guide/solar-en.svg#gh-light-mode-only" alt="100° E gives 21:56:56, Hai on 31 January. 120° E gives 23:16:56, Zi on 1 February." width="100%"><img src="./docs/guide/solar-en-dark.svg#gh-dark-mode-only" alt="100° E gives 21:56:56, Hai on 31 January. 120° E gives 23:16:56, Zi on 1 February." width="100%"></p>
 
 **Follow the 120° E example.** The [chart entry point](./lib/ziwei/chart-entry.ts) passes the adjusted date and hour branch to the [engine](./lib/ziwei/algorithm.ts). The diagram shows only the 14 major stars. Start at Chou, the green Life Palace with Tianji. Find Jumen in Si, Tiantong in You and Tianliang opposite in Wei.
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/chart-en-dark.svg"><img src="./docs/guide/chart-en.svg" alt="Tianji in the Life Palace at Chou, Career at Si, Wealth at You and Travel at Wei." width="100%"></picture></p>
+<p><img src="./docs/guide/chart-en.svg#gh-light-mode-only" alt="Tianji in the Life Palace at Chou, Career at Si, Wealth at You and Travel at Wei." width="100%"><img src="./docs/guide/chart-en-dark.svg#gh-dark-mode-only" alt="Tianji in the Life Palace at Chou, Career at Si, Wealth at You and Travel at Wei." width="100%"></p>
 
 The lecture starts at Si. This example starts at Chou. The triangle stays the same, but **the opposite palace moves from Hai to Wei**. [Compare the lecture drawings](#reading-example).
 
@@ -198,7 +198,7 @@ The [final dataset](https://github.com/Renhuai123/ziwei-doushu/releases/tag/fina
 
 For a male born in Shanghai at 20:10 on 4 July 1985, the offline tool converts the clock reading to solar time. The calendar index gives month 5, day 17 of the Yichou year. Adding the Xu hour and sex gives the chart key `01-05-17-10-male`.
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/lookup-en-dark.svg"><img src="./docs/guide/lookup-en.svg" alt="Chart 01-05-17-10-male is stored in jiazi-01-yichou.jsonl.zst." width="100%"></picture></p>
+<p><img src="./docs/guide/lookup-en.svg#gh-light-mode-only" alt="Chart 01-05-17-10-male is stored in jiazi-01-yichou.jsonl.zst." width="100%"><img src="./docs/guide/lookup-en-dark.svg#gh-dark-mode-only" alt="Chart 01-05-17-10-male is stored in jiazi-01-yichou.jsonl.zst." width="100%"></p>
 
 The initial `01` selects the Yichou file. This example needs about **666 MB** including the indexes and tools. Run the [lookup commands](#datasets) to retrieve natal readings, 12 ten-year periods and yearly readings for ages 1 to 120.
 
@@ -223,7 +223,7 @@ The initial `01` selects the Yichou file. This example needs about **666 MB** in
 
 Each chart covers 13 topics at three scales. There is one natal reading per topic, one for each of 12 ten-year periods and one for every age from 1 to 120. That gives **1,729 passages per chart**.
 
-<p><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/dataset-en-dark.svg"><img src="./docs/guide/dataset-en.svg" alt="2.362 TB of JSONL compresses to 38.58 GB. Each of 518,400 charts has 1,729 passages, for 896,313,600 in total." width="100%"></picture></a></p>
+<p><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition#gh-light-mode-only"><img src="./docs/guide/dataset-en.svg" alt="2.362 TB of JSONL compresses to 38.58 GB. Each of 518,400 charts has 1,729 passages, for 896,313,600 in total." width="100%"></a><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition#gh-dark-mode-only"><img src="./docs/guide/dataset-en-dark.svg" alt="2.362 TB of JSONL compresses to 38.58 GB. Each of 518,400 charts has 1,729 passages, for 896,313,600 in total." width="100%"></a></p>
 
 **[Download the dataset](https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition)** · [Look up a chart](#datasets) · [Manifest](https://github.com/Renhuai123/ziwei-doushu/releases/download/final-edition/MANIFEST.json) · [SHA-256 checksums](https://github.com/Renhuai123/ziwei-doushu/releases/download/final-edition/SHA256SUMS.txt)
 
@@ -257,10 +257,8 @@ The calendar index spans 2,488,070 days from 4713 BCE to 2099 CE. The release al
 Astra, Kimi and DeepSeek each took notes independently. We compared the three versions across 613 sections. The final text uses 18,234 entries from Astra, 3,827 from Kimi and 1,406 from DeepSeek. We rewrote another 2,870 after checking the source material.
 
 <p align="center">
-<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./docs/final-progress/progress-en-dark.svg">
-<img src="./docs/final-progress/progress-en-light.svg" width="900" alt="Progress of all 17 episodes: blocks per episode, how many blocks finished steps ① diff, ③ Kimi blind read, ③ DeepSeek blind read, ④ match, ⑤ ruling and ⑥ final pick, which model did steps ⑤⑥, and whether the episode recap is finalized">
-</picture></a>
+<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/#gh-light-mode-only"><img src="./docs/final-progress/progress-en-light.svg" width="900" alt="Progress of all 17 episodes: blocks per episode, how many blocks finished steps ① diff, ③ Kimi blind read, ③ DeepSeek blind read, ④ match, ⑤ ruling and ⑥ final pick, which model did steps ⑤⑥, and whether the episode recap is finalized"></a>
+<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/#gh-dark-mode-only"><img src="./docs/final-progress/progress-en-dark.svg" width="900" alt="Progress of all 17 episodes: blocks per episode, how many blocks finished steps ① diff, ③ Kimi blind read, ③ DeepSeek blind read, ④ match, ⑤ ruling and ⑥ final pick, which model did steps ⑤⑥, and whether the episode recap is finalized"></a>
 </p>
 <p align="center"><sub>Click the table to open the final-version index on the website</sub></p>
 <p align="center"><sub>

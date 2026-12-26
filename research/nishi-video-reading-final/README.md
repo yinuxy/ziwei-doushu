@@ -51,10 +51,8 @@ GPT-6.2 Astra、Kimi K3.1 Pro、DeepSeek V4.1 Flash 各自学完同一套课。�
 <p>分数表示已做块数和本集总块数。第 ② 步核字幕，与第 ④ 步一起完成。第 ⑤ 步裁定、第 ⑥ 步敲定用谁的写法，由「⑤⑥ 由谁做」一栏的模型完成：Astra 做了 10 集，Gemini 4 Neon 做了 7 集。每一步具体做什么，见最终版目录说明的第三节「怎么做出来的」。</p>
 
 <p align="center">
-<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="../../docs/final-progress/progress-zh-dark.svg">
-<img src="../../docs/final-progress/progress-zh-light.svg" width="900" alt="17 集各步的完成情况：每集的块数，① 找不同、③ Kimi 盲看、③ DeepSeek 盲看、④ 比对、⑤ 裁定、⑥ 敲定各做完多少块，第 ⑤⑥ 步由谁做，全集总结是否已敲定">
-</picture></a>
+<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/#gh-light-mode-only"><img src="../../docs/final-progress/progress-zh-light.svg" width="900" alt="17 集各步的完成情况：每集的块数，① 找不同、③ Kimi 盲看、③ DeepSeek 盲看、④ 比对、⑤ 裁定、⑥ 敲定各做完多少块，第 ⑤⑥ 步由谁做，全集总结是否已敲定"></a>
+<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/#gh-dark-mode-only"><img src="../../docs/final-progress/progress-zh-dark.svg" width="900" alt="17 集各步的完成情况：每集的块数，① 找不同、③ Kimi 盲看、③ DeepSeek 盲看、④ 比对、⑤ 裁定、⑥ 敲定各做完多少块，第 ⑤⑥ 步由谁做，全集总结是否已敲定"></a>
 </p>
 <p align="center"><sub>点表格进入网站上的最终版目录</sub></p>
 <p align="center"><sub>

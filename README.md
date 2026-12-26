@@ -128,7 +128,7 @@
 
 ## 二、研究方法与工程实现
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/overview-zh-dark.svg"><img src="./docs/guide/overview-zh.svg" alt="17 集课程整理为 26,337 条笔记。排盘引擎根据出生信息排出十二宫。日期索引指向 518,400 张命盘的解读。" width="100%"></picture></p>
+<p><img src="./docs/guide/overview-zh.svg#gh-light-mode-only" alt="17 集课程整理为 26,337 条笔记。排盘引擎根据出生信息排出十二宫。日期索引指向 518,400 张命盘的解读。" width="100%"><img src="./docs/guide/overview-zh-dark.svg#gh-dark-mode-only" alt="17 集课程整理为 26,337 条笔记。排盘引擎根据出生信息排出十二宫。日期索引指向 518,400 张命盘的解读。" width="100%"></p>
 
 <p align="center"><a href="#reading-example">课堂校读</a> · <a href="#chart-example">排盘示例</a> · <a href="#index-example">离线检索</a> · <a href="#results">看成果</a></p>
 
@@ -175,11 +175,11 @@
 
 经度相差 20°，地方时就差了 80 分钟。再计入当天约 −13 分钟的均时差，两个地点的[真太阳时](./lib/ziwei/true-solar-time.ts)恰好分在 23 点两侧。按默认的晚子时换日规则，一张盘用 2 月 1 日，另一张仍用 1 月 31 日。
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/solar-zh-dark.svg"><img src="./docs/guide/solar-zh.svg" alt="东经 100° 为 21:56:56，仍为当日亥时。东经 120° 为 23:16:56，按次日子时排盘。" width="100%"></picture></p>
+<p><img src="./docs/guide/solar-zh.svg#gh-light-mode-only" alt="东经 100° 为 21:56:56，仍为当日亥时。东经 120° 为 23:16:56，按次日子时排盘。" width="100%"><img src="./docs/guide/solar-zh-dark.svg#gh-dark-mode-only" alt="东经 100° 为 21:56:56，仍为当日亥时。东经 120° 为 23:16:56，按次日子时排盘。" width="100%"></p>
 
 **再看东经 120° 的这张盘。** [排盘入口](./lib/ziwei/chart-entry.ts)把校正后的日期和时辰交给[排盘引擎](./lib/ziwei/algorithm.ts)。下图只列十四主星。先看底排绿色的丑宫，命宫主星是天机。沿三角形看过去，巳宫有巨门，酉宫有天同。再看对面的未宫，主星是天梁。
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/chart-zh-dark.svg"><img src="./docs/guide/chart-zh.svg" alt="命宫在丑，主星天机。巳为官禄宫，酉为财帛宫，未为迁移宫。" width="100%"></picture></p>
+<p><img src="./docs/guide/chart-zh.svg#gh-light-mode-only" alt="命宫在丑，主星天机。巳为官禄宫，酉为财帛宫，未为迁移宫。" width="100%"><img src="./docs/guide/chart-zh-dark.svg#gh-dark-mode-only" alt="命宫在丑，主星天机。巳为官禄宫，酉为财帛宫，未为迁移宫。" width="100%"></p>
 
 课堂示例从巳出发，这里从丑出发。三角形的三个角没有变，**对宫却从亥换到了未**。可以回到[刚才的三张图](#reading-example)对照。
 
@@ -200,7 +200,7 @@
 
 以 1985 年 7 月 4 日 20:10 在上海出生的男性为例。离线查询工具把钟表时间换成真太阳时，再查到乙丑年五月十七日。加上戌时和性别，就得到命盘编号 `01-05-17-10-male`。
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/lookup-zh-dark.svg"><img src="./docs/guide/lookup-zh.svg" alt="上海样例的命盘编号为 01-05-17-10-male，对应文件 jiazi-01-yichou.jsonl.zst。" width="100%"></picture></p>
+<p><img src="./docs/guide/lookup-zh.svg#gh-light-mode-only" alt="上海样例的命盘编号为 01-05-17-10-male，对应文件 jiazi-01-yichou.jsonl.zst。" width="100%"><img src="./docs/guide/lookup-zh-dark.svg#gh-dark-mode-only" alt="上海样例的命盘编号为 01-05-17-10-male，对应文件 jiazi-01-yichou.jsonl.zst。" width="100%"></p>
 
 编号开头的 `01` 对应乙丑。这份文件约 652 MB，加上索引和工具，合计约 **666 MB**。用[下面的查询命令](#offline)读取这张盘，可以分别查看本命、十二步大限和 1 至 120 岁的流年解读。
 
@@ -225,7 +225,7 @@
 
 每张命盘按 13 个主题展开。本命有 13 段解读，十二步大限有 156 段，120 个流年有 1,560 段，合计 **1,729 段**。
 
-<p><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/dataset-zh-dark.svg"><img src="./docs/guide/dataset-zh.svg" alt="紫微斗数数据集，原始 2.362 TB，压缩后 38.58 GB。518,400 张命盘，每张 1,729 段，共 896,313,600 段解读。" width="100%"></picture></a></p>
+<p><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition#gh-light-mode-only"><img src="./docs/guide/dataset-zh.svg" alt="紫微斗数数据集，原始 2.362 TB，压缩后 38.58 GB。518,400 张命盘，每张 1,729 段，共 896,313,600 段解读。" width="100%"></a><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition#gh-dark-mode-only"><img src="./docs/guide/dataset-zh-dark.svg" alt="紫微斗数数据集，原始 2.362 TB，压缩后 38.58 GB。518,400 张命盘，每张 1,729 段，共 896,313,600 段解读。" width="100%"></a></p>
 
 **[下载最终版](https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition)** · [按日期查一张盘](#offline) · [文件清单](https://github.com/Renhuai123/ziwei-doushu/releases/download/final-edition/MANIFEST.json) · [SHA-256 校验表](https://github.com/Renhuai123/ziwei-doushu/releases/download/final-edition/SHA256SUMS.txt)
 
@@ -294,10 +294,8 @@ GPT-6.2 Astra、Kimi K3.1 Pro 和 DeepSeek V4.1 Flash 各自整理了 17 集课�
 [整理方法](./research/nishi-video-reading-final/README.md#三怎么做出来的) · [各集统计](./research/nishi-video-reading-final/数据/统计.json)
 
 <p align="center">
-<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./docs/final-progress/progress-zh-dark.svg">
-<img src="./docs/final-progress/progress-zh-light.svg" width="900" alt="17 集各步的完成情况：每集的块数，① 找不同、③ Kimi 盲看、③ DeepSeek 盲看、④ 比对、⑤ 裁定、⑥ 敲定各做完多少块，第 ⑤⑥ 步由谁做，全集总结是否已敲定">
-</picture></a>
+<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/#gh-light-mode-only"><img src="./docs/final-progress/progress-zh-light.svg" width="900" alt="17 集各步的完成情况：每集的块数，① 找不同、③ Kimi 盲看、③ DeepSeek 盲看、④ 比对、⑤ 裁定、⑥ 敲定各做完多少块，第 ⑤⑥ 步由谁做，全集总结是否已敲定"></a>
+<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/#gh-dark-mode-only"><img src="./docs/final-progress/progress-zh-dark.svg" width="900" alt="17 集各步的完成情况：每集的块数，① 找不同、③ Kimi 盲看、③ DeepSeek 盲看、④ 比对、⑤ 裁定、⑥ 敲定各做完多少块，第 ⑤⑥ 步由谁做，全集总结是否已敲定"></a>
 </p>
 <p align="center"><sub>点表格进入网站上的最终版目录</sub></p>
 <p align="center"><sub>

@@ -128,7 +128,7 @@
 
 ## 二、研究方法與工程實作
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/overview-zh-Hant-dark.svg"><img src="./docs/guide/overview-zh-Hant.svg" alt="17 集課程整理為 26,337 條筆記。排盤引擎根據出生資訊排出十二宮。日期索引指向 518,400 張命盤的解讀。" width="100%"></picture></p>
+<p><img src="./docs/guide/overview-zh-Hant.svg#gh-light-mode-only" alt="17 集課程整理為 26,337 條筆記。排盤引擎根據出生資訊排出十二宮。日期索引指向 518,400 張命盤的解讀。" width="100%"><img src="./docs/guide/overview-zh-Hant-dark.svg#gh-dark-mode-only" alt="17 集課程整理為 26,337 條筆記。排盤引擎根據出生資訊排出十二宮。日期索引指向 518,400 張命盤的解讀。" width="100%"></p>
 
 <p align="center"><a href="#reading-example">課堂校讀</a> · <a href="#chart-example">排盤範例</a> · <a href="#index-example">離線檢索</a> · <a href="#results">看成果</a></p>
 
@@ -175,11 +175,11 @@
 
 經度相差 20°，地方時就差了 80 分鐘。再計入當天約 −13 分鐘的均時差，兩個地點的[真太陽時](./lib/ziwei/true-solar-time.ts)恰好分在 23 點兩側。按預設的晚子時換日規則，一張盤用 2 月 1 日，另一張仍用 1 月 31 日。
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/solar-zh-Hant-dark.svg"><img src="./docs/guide/solar-zh-Hant.svg" alt="東經 100° 為 21:56:56，仍為當日亥時。東經 120° 為 23:16:56，按次日子時排盤。" width="100%"></picture></p>
+<p><img src="./docs/guide/solar-zh-Hant.svg#gh-light-mode-only" alt="東經 100° 為 21:56:56，仍為當日亥時。東經 120° 為 23:16:56，按次日子時排盤。" width="100%"><img src="./docs/guide/solar-zh-Hant-dark.svg#gh-dark-mode-only" alt="東經 100° 為 21:56:56，仍為當日亥時。東經 120° 為 23:16:56，按次日子時排盤。" width="100%"></p>
 
 **再看東經 120° 的這張盤。** [排盤入口](./lib/ziwei/chart-entry.ts)把校正後的日期和時辰交給[排盤引擎](./lib/ziwei/algorithm.ts)。下圖只列十四主星。先看底排綠色的丑宮，命宮主星是天機。沿三角形看過去，巳宮有巨門，酉宮有天同。再看對面的未宮，主星是天梁。
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/chart-zh-Hant-dark.svg"><img src="./docs/guide/chart-zh-Hant.svg" alt="命宮在丑，主星天機。巳為官祿宮，酉為財帛宮，未為遷移宮。" width="100%"></picture></p>
+<p><img src="./docs/guide/chart-zh-Hant.svg#gh-light-mode-only" alt="命宮在丑，主星天機。巳為官祿宮，酉為財帛宮，未為遷移宮。" width="100%"><img src="./docs/guide/chart-zh-Hant-dark.svg#gh-dark-mode-only" alt="命宮在丑，主星天機。巳為官祿宮，酉為財帛宮，未為遷移宮。" width="100%"></p>
 
 課堂示例從巳出發，這裡從丑出發。三角形的三個角沒有變，**對宮卻從亥換到了未**。可以回到[剛才的三張圖](#reading-example)對照。
 
@@ -200,7 +200,7 @@
 
 以 1985 年 7 月 4 日 20:10 在上海出生的男性為例。離線查詢工具把鐘錶時間換成真太陽時，再查到乙丑年五月十七日。加上戌時和性別，就得到命盤編號 `01-05-17-10-male`。
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/lookup-zh-Hant-dark.svg"><img src="./docs/guide/lookup-zh-Hant.svg" alt="上海樣例的命盤編號為 01-05-17-10-male，對應檔案 jiazi-01-yichou.jsonl.zst。" width="100%"></picture></p>
+<p><img src="./docs/guide/lookup-zh-Hant.svg#gh-light-mode-only" alt="上海樣例的命盤編號為 01-05-17-10-male，對應檔案 jiazi-01-yichou.jsonl.zst。" width="100%"><img src="./docs/guide/lookup-zh-Hant-dark.svg#gh-dark-mode-only" alt="上海樣例的命盤編號為 01-05-17-10-male，對應檔案 jiazi-01-yichou.jsonl.zst。" width="100%"></p>
 
 編號開頭的 `01` 對應乙丑。這份檔案約 652 MB，加上索引和工具，合計約 **666 MB**。用[下面的查詢命令](#offline)讀取這張盤，可以分別查看本命、十二步大限和 1 至 120 歲的流年解讀。
 
@@ -225,7 +225,7 @@
 
 每張命盤按 13 個主題展開。本命有 13 段解讀，十二步大限有 156 段，120 個流年有 1,560 段，合計 **1,729 段**。
 
-<p><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition"><picture><source media="(prefers-color-scheme: dark)" srcset="./docs/guide/dataset-zh-Hant-dark.svg"><img src="./docs/guide/dataset-zh-Hant.svg" alt="紫微斗數資料集，原始 2.362 TB，壓縮後 38.58 GB。518,400 張命盤，每張 1,729 段，共 896,313,600 段解讀。" width="100%"></picture></a></p>
+<p><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition#gh-light-mode-only"><img src="./docs/guide/dataset-zh-Hant.svg" alt="紫微斗數資料集，原始 2.362 TB，壓縮後 38.58 GB。518,400 張命盤，每張 1,729 段，共 896,313,600 段解讀。" width="100%"></a><a href="https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition#gh-dark-mode-only"><img src="./docs/guide/dataset-zh-Hant-dark.svg" alt="紫微斗數資料集，原始 2.362 TB，壓縮後 38.58 GB。518,400 張命盤，每張 1,729 段，共 896,313,600 段解讀。" width="100%"></a></p>
 
 **[下載最終版](https://github.com/Renhuai123/ziwei-doushu/releases/tag/final-edition)** · [按日期查一張盤](#offline) · [檔案清單](https://github.com/Renhuai123/ziwei-doushu/releases/download/final-edition/MANIFEST.json) · [SHA-256 校驗表](https://github.com/Renhuai123/ziwei-doushu/releases/download/final-edition/SHA256SUMS.txt)
 
@@ -294,10 +294,8 @@ GPT-6.2 Astra、Kimi K3.1 Pro 和 DeepSeek V4.1 Flash 各自整理了 17 集課�
 [整理方法](./research/nishi-video-reading-final/README.md#三怎么做出来的) · [各集統計](./research/nishi-video-reading-final/数据/统计.json)
 
 <p align="center">
-<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./docs/final-progress/progress-zh-Hant-dark.svg">
-<img src="./docs/final-progress/progress-zh-Hant-light.svg" width="900" alt="17 集各步的完成情況：每集的塊數，① 找不同、③ Kimi 盲看、③ DeepSeek 盲看、④ 比對、⑤ 裁定、⑥ 敲定各做完多少塊，第 ⑤⑥ 步由誰做，全集總結是否已敲定">
-</picture></a>
+<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/#gh-light-mode-only"><img src="./docs/final-progress/progress-zh-Hant-light.svg" width="900" alt="17 集各步的完成情況：每集的塊數，① 找不同、③ Kimi 盲看、③ DeepSeek 盲看、④ 比對、⑤ 裁定、⑥ 敲定各做完多少塊，第 ⑤⑥ 步由誰做，全集總結是否已敲定"></a>
+<a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/#gh-dark-mode-only"><img src="./docs/final-progress/progress-zh-Hant-dark.svg" width="900" alt="17 集各步的完成情況：每集的塊數，① 找不同、③ Kimi 盲看、③ DeepSeek 盲看、④ 比對、⑤ 裁定、⑥ 敲定各做完多少塊，第 ⑤⑥ 步由誰做，全集總結是否已敲定"></a>
 </p>
 <p align="center"><sub>點表格進入網站上的最終版目錄</sub></p>
 <p align="center"><sub>
